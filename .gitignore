@@ -1,0 +1,9 @@
+# Scan output
+*.csv
+subdomains.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

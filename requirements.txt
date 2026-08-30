@@ -1,0 +1,9 @@
+# Required
+requests
+rich
+
+# Optional: subdomain enumeration (pip-installable)
+sublist3r
+
+# Optional external tool (not pip-installable): ProjectDiscovery subfinder.
+# Install separately and pass --subfinder. See the README for details.
